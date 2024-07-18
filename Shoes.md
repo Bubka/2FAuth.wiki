@@ -1,1 +1,0 @@
-![Men's Low Top Sneakers $129.95](https://www.pimpcityclothing.com/shopall/p/mens-clothing)
